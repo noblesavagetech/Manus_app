@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768110064567,
+      "tag": "0000_vengeful_shinobi_shaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1768110217424,
+      "tag": "0001_mysterious_machine_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1768114378392,
+      "tag": "0002_unusual_kulan_gath",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "query": "CREATE INDEX IF NOT EXISTS idx_clients_userId ON clients(userId);\nCREATE INDEX IF NOT EXISTS idx_documents_userId ON documents(userId);\nCREATE INDEX IF NOT EXISTS idx_documents_clientId ON documents(clientId);\nCREATE INDEX IF NOT EXISTS idx_documents_status ON documents(status);\nCREATE INDEX IF NOT EXISTS idx_transactions_clientId ON bookkeepingTransactions(clientId);\nCREATE INDEX IF NOT EXISTS idx_transactions_date ON bookkeepingTransactions(transactionDate);\nCREATE INDEX IF NOT EXISTS idx_kpi_clientId_date ON kpiSnapshots(clientId, snapshotDate);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user nsfUWH3bLYtGCxj.4e26670a66e0 --database UdZm8cCrqdRVBaZC6yUVFb --execute CREATE INDEX IF NOT EXISTS idx_clients_userId ON clients(userId);\nCREATE INDEX IF NOT EXISTS idx_documents_userId ON documents(userId);\nCREATE INDEX IF NOT EXISTS idx_documents_clientId ON documents(clientId);\nCREATE INDEX IF NOT EXISTS idx_documents_status ON documents(status);\nCREATE INDEX IF NOT EXISTS idx_transactions_clientId ON bookkeepingTransactions(clientId);\nCREATE INDEX IF NOT EXISTS idx_transactions_date ON bookkeepingTransactions(transactionDate);\nCREATE INDEX IF NOT EXISTS idx_kpi_clientId_date ON kpiSnapshots(clientId, snapshotDate);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 2403
+}
